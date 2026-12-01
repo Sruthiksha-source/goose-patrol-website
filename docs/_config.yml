@@ -1,9 +1,0 @@
-title: Goose Patrol
-description: "Engineering 1 coursework: creating a game with libGDX - Assessment 2"
-theme: minima
-header_pages:
-  - requirements.md
-  - architecture.md
-  - planning.md
-  - risks.md
-  - implementation.md
